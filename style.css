@@ -1,89 +1,170 @@
-:root {
-  color-scheme: dark;
-  --background: #0a0a0b;
-  --surface: #18181a;
-  --yellow: #ffd43b;
-  --muted: #bdbbb4;
-  --line: #38352c;
+
+/* ===== ANCAP THEME ===== */
+
+* {
+    box-sizing: border-box;
 }
-* { box-sizing: border-box; }
+
 body {
-  margin: 0;
-  min-height: 100vh;
-  padding: clamp(20px, 5vw, 72px);
-  background: radial-gradient(ellipse at 12% 0%, #382d0e, transparent 43%), var(--background);
-  color: #f5f3ed;
-  font: 16px/1.55 "Segoe UI", system-ui, sans-serif;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 45px 25px;
+    background: #0a0a0a;
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
 }
-body > h1, body > form, body > box, body > div {
-  max-width: 920px;
-  margin-left: auto;
-  margin-right: auto;
-}
+
+/* ===== NADPISY ===== */
+
 h1 {
-  font-size: clamp(40px, 7vw, 76px);
-  line-height: 1.05;
-  letter-spacing: -.06em;
-  color: var(--yellow);
-  margin-top: 0;
-  margin-bottom: 30px;
+    color: #f5c518;
+    font-size: 30px;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #d4a900;
+    letter-spacing: 1px;
 }
+
+h1:last-of-type {
+    margin-top: 55px;
+}
+
+/* ===== VÝBĚR ZEMĚ ===== */
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    color: #d4af37;
+    font-weight: bold;
+}
+
+select {
+    width: 100%;
+    max-width: 350px;
+    padding: 14px;
+    background: #171717;
+    color: #f5c518;
+    border: 1px solid #a88719;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+select:focus {
+    outline: 2px solid #f5c518;
+}
+
+/* ===== FORMULÁŘ ===== */
+
 form {
-  padding: clamp(20px, 4vw, 32px);
-  background: linear-gradient(125deg, #242014, var(--surface) 65%);
-  border: 1px solid #554823;
-  border-radius: 20px;
-  box-shadow: 0 12px 32px #0005;
-  margin-bottom: 22px;
+    margin: 30px 0;
+    padding: 25px;
+    background: #171717;
+    border: 1px solid #403513;
+    border-radius: 10px;
 }
-form::before {
-  content: "Hrubá měsíční mzda";
-  display: block;
-  color: var(--muted);
-  font-weight: 650;
-  margin-bottom: 10px;
-}
+
 input[type="number"] {
-  width: min(100%, 360px);
-  padding: 12px 16px;
-  border: 1px solid #655426;
-  border-radius: 12px;
-  background: #0e0e0d;
-  color: var(--yellow);
-  font: 700 25px/1.35 "Segoe UI", system-ui, sans-serif;
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 25px;
+    background: #0a0a0a;
+    color: #f5c518;
+    border: 1px solid #a88719;
+    border-radius: 6px;
+    font-size: 18px;
 }
+
+input[type="number"]:focus {
+    outline: 2px solid #f5c518;
+}
+
 input[type="range"] {
-  display: block;
-  width: 100%;
-  margin: 22px 0 4px;
-  accent-color: var(--yellow);
-  cursor: pointer;
+    width: 100%;
+    accent-color: #f5c518;
+    cursor: pointer;
 }
-input:focus-visible {
-  outline: 2px solid var(--yellow);
-  outline-offset: 4px;
+
+/* ===== VÝSLEDKOVÉ KARTY ===== */
+
+box {
+    display: block;
+    padding: 20px;
+    margin-bottom: 12px;
+    background: #171717;
+    border: 1px solid #38301a;
+    border-radius: 8px;
+    color: #dddddd;
+    font-size: 16px;
+    transition: 0.2s;
 }
-box, #cista_mzda, #naklady_na_zamestnance, #celkove_odvody_statu {
-  display: block;
-  margin-top: 14px;
-  margin-bottom: 14px;
-  padding: 22px 24px;
-  border: 1px solid var(--line);
-  border-left: 5px solid var(--yellow);
-  border-radius: 15px;
-  background: linear-gradient(110deg, #242116, var(--surface) 70%);
-  box-shadow: 0 8px 24px #0003;
-  font-size: clamp(17px, 2.4vw, 24px);
-  font-weight: 700;
-  overflow-wrap: anywhere;
+
+box:hover {
+    transform: translateY(-2px);
+    border-color: #d4af37;
 }
+
+/* Čistá mzda */
+
 #cista_mzda {
-  color: var(--yellow);
-  border-color: #675522;
+    border-left: 4px solid #f5c518;
+    color: #f5c518;
+    font-weight: bold;
+    font-size: 19px;
 }
+
+/* Náklady zaměstnavatele */
+
+#naklady_na_zamestnance {
+    border-left: 4px solid #c49a20;
+}
+
+/* Celkové odvody */
+
+#celkove_odvody_statu {
+    border-left: 4px solid #e0b52c;
+}
+
+/* Sociální pojištění */
+
+#socialni_pojisteni {
+    border-left: 4px solid #a88719;
+}
+
+/* Zdravotní pojištění */
+
+#zdravotni_pojisteni {
+    border-left: 4px solid #806817;
+}
+
+/* ===== GRAF ===== */
+
+.graf {
+    max-width: 650px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 30px;
+    background: #171717;
+    border: 1px solid #a88719;
+    border-radius: 10px;
+}
+
+/* ===== MOBIL ===== */
+
 @media (max-width: 600px) {
-  body { padding: 20px 14px; }
-  box, #cista_mzda, #naklady_na_zamestnance, #celkove_odvody_statu {
-    padding: 16px;
-  }
+    body {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    form {
+        padding: 18px;
+    }
+
+    .graf {
+        padding: 15px;
+    }
 }

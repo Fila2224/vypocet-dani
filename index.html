@@ -3,25 +3,63 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="style.css">
+        <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
         <script src="j.js" defer></script>
+        
         <title> libertarianstvi</title>
     </head>
     <body>
         <h1>DANE   fuj</h1>
+
+        <label for="country">Choose a country:</label>
+
+        <select id="country">
+            <option value="argentina">Argentina</option>
+            <option value="usa">USA</option>
+            <option value="switzerland">Switzerland</option>
+            <option value="japan">Japan</option>
+            <option value="germany">Germany</option>
+            <option value="czechia">czechia</option>
+            <option value="singapore">Singapore</option>
+            <option value="hongkong">Hong Kong</option>
+            <option value="georgia">Georgia</option>
+            <option value="estonia">Estonia</option>
+            <option value="ireland">Ireland</option>
+            <option value="newzealand">New Zealand</option>
+            <option value="uae">United Arab Emirates</option>
+            <option value="panama">Panama</option>
+            <option value="elsalvador">El Salvador</option>
+            <option value="liechtenstein">Liechtenstein</option>
+        </select>
         <form>
-            <input type="number" id="mzda" min="0"  value="50000">
+            <input type="number" id="mzda" min="0" max="500000" value="50000">
             <input type="range" id="posuvnik"
                             min="0"  max = "500000" value="50000" step="10">
         </form>
         <box id="cista_mzda">
             
         </box>
+        <box id="pomer">  
+
+        </box>
         <box id="naklady_na_zamestnance">
 
         </box>
-        <box id = celkove_odvody_statu>
+        <box id = "celkove_odvody_statu">
 
         </box>
+        <box id = "socialni_pojisteni">
+
+        </box>
+        <box id = "zdravotni_pojisteni">
+            
+        </box>
+        <h1>kam tyto penize jdou?</h1>
+        <div class="graf">
+            <canvas id ="where_the_money_goes"></canvas>
+        </div>
+        
+
     </body>
     
 </html>
