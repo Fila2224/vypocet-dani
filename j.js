@@ -20,7 +20,8 @@ const countries = {
             "Obrana": 1.26,
             "Kultura a rekreace": 1.22,
             "Bydlení a komunální služby": 0.84,
-            "Životní prostředí": 0.82
+            "Životní prostředí": 0.82,
+            "Úroky z dluhu": 1.2
         }
     },
 
@@ -40,7 +41,8 @@ const countries = {
             "Bezpečnost": 8,
             "Státní správa": 10,
             "Ekonomické záležitosti": 10,
-            "Ostatní": 5
+            "Ostatní": 5,
+            "Úroky z dluhu": 7
         }
     },
 
@@ -100,7 +102,8 @@ const countries = {
             "Doprava": 5,
             "Státní správa": 8,
             "Ekonomické záležitosti": 8,
-            "Ostatní": 15
+            "Ostatní": 15,
+            "Úroky z dluhu": 3
         }
     },
 
@@ -120,7 +123,8 @@ const countries = {
             "Doprava": 8,
             "Státní správa": 8,
             "Ekonomické záležitosti": 7,
-            "Ostatní": 10
+            "Ostatní": 10,
+            "Úroky z dluhu": 1
         }
     },
 
@@ -141,7 +145,8 @@ singapore: {
         "Státní správa": 8,
         "Ekonomické záležitosti": 8,
         "Bydlení": 5,
-        "Ostatní": 5
+        "Ostatní": 5,
+        "Úroky z dluhu": 3
     }
 },
 
@@ -162,7 +167,8 @@ hongkong: {
         "Státní správa": 8,
         "Bezpečnost": 5,
         "Ekonomické záležitosti": 4,
-        "Ostatní": 3
+        "Ostatní": 3,
+        "Úroky z dluhu": 2
     }
 },
 
@@ -183,7 +189,8 @@ georgia: {
         "Státní správa": 10,
         "Doprava": 8,
         "Ekonomické záležitosti": 7,
-        "Ostatní": 5
+        "Ostatní": 5,
+        "Úroky z dluhu": 3
     }
 },
 
@@ -204,7 +211,8 @@ estonia: {
         "Státní správa": 8,
         "Ekonomické záležitosti": 8,
         "Bezpečnost": 5,
-        "Ostatní": 5
+        "Ostatní": 5,
+        "Úroky z dluhu": 1
     }
 },
 
@@ -267,7 +275,8 @@ uae: {
         "Školství": 10,
         "Ekonomické záležitosti": 10,
         "Sociální ochrana": 4,
-        "Ostatní": 2
+        "Ostatní": 2,
+        "Úroky z dluhu": 0
     }
 },
 
@@ -288,7 +297,8 @@ panama: {
         "Bezpečnost": 8,
         "Státní správa": 8,
         "Ekonomické záležitosti": 5,
-        "Ostatní": 4
+        "Ostatní": 4,
+        "Úroky z dluhu": 4
     }
 },
 
@@ -309,7 +319,8 @@ elsalvador: {
         "Doprava": 8,
         "Státní správa": 7,
         "Ekonomické záležitosti": 5,
-        "Ostatní": 3
+        "Ostatní": 3,
+        "Úroky z dluhu": 5
     }
 },
 
@@ -330,7 +341,228 @@ liechtenstein: {
         "Státní správa": 10,
         "Ekonomické záležitosti": 10,
         "Kultura": 5,
-        "Ostatní": 5
+        "Ostatní": 5,
+        "Úroky z dluhu": 1
+    }
+},
+
+denmark: {
+    socialEmployee: 0.08,
+    healthEmployee: 0,
+    socialEmployer: 0,
+    healthEmployer: 0,
+    taxThreshold: 100000000,
+    taxBasic: 0.37,
+    taxHigher: 0.55,
+    expenses: {
+        "Sociální ochrana": 38,
+        "Zdravotnictví": 13,
+        "Školství": 10,
+        "Doprava": 7,
+        "Státní správa": 8,
+        "Ekonomické záležitosti": 7,
+        "Obrana": 3,
+        "Kultura": 5,
+        "Ostatní": 9,
+        "Úroky z dluhu": 2
+    }
+},
+
+norway: {
+    socialEmployee: 0.072,
+    healthEmployee: 0,
+    socialEmployer: 0.141,
+    healthEmployer: 0,
+    taxThreshold: 100000000,
+    taxBasic: 0.22,
+    taxHigher: 0.47,
+    expenses: {
+        "Sociální ochrana": 35,
+        "Zdravotnictví": 15,
+        "Školství": 10,
+        "Doprava": 8,
+        "Obrana": 4,
+        "Státní správa": 8,
+        "Ekonomické záležitosti": 7,
+        "Kultura": 5,
+        "Ostatní": 8,
+        "Úroky z dluhu": 1
+    }
+},
+
+sweden: {
+    socialEmployee: 0.07,
+    healthEmployee: 0,
+    socialEmployer: 0.3142,
+    healthEmployer: 0,
+    taxThreshold: 100000000,
+    taxBasic: 0.20,
+    taxHigher: 0.52,
+    expenses: {
+        "Sociální ochrana": 35,
+        "Zdravotnictví": 12,
+        "Školství": 10,
+        "Doprava": 7,
+        "Obrana": 4,
+        "Státní správa": 9,
+        "Ekonomické záležitosti": 7,
+        "Kultura": 5,
+        "Ostatní": 11,
+        "Úroky z dluhu": 2
+    }
+},
+
+finland: {
+    socialEmployee: 0.082,
+    healthEmployee: 0,
+    socialEmployer: 0.19,
+    healthEmployer: 0,
+    taxThreshold: 100000000,
+    taxBasic: 0.12,
+    taxHigher: 0.44,
+    expenses: {
+        "Sociální ochrana": 34,
+        "Zdravotnictví": 13,
+        "Školství": 11,
+        "Doprava": 7,
+        "Obrana": 4,
+        "Státní správa": 9,
+        "Ekonomické záležitosti": 8,
+        "Kultura": 4,
+        "Ostatní": 10,
+        "Úroky z dluhu": 3
+    }
+},
+
+iceland: {
+    socialEmployee: 0.062,
+    healthEmployee: 0,
+    socialEmployer: 0.0694,
+    healthEmployer: 0,
+    taxThreshold: 100000000,
+    taxBasic: 0.31,
+    taxHigher: 0.46,
+    expenses: {
+        "Sociální ochrana": 30,
+        "Zdravotnictví": 16,
+        "Školství": 12,
+        "Doprava": 8,
+        "Obrana": 1,
+        "Státní správa": 10,
+        "Ekonomické záležitosti": 8,
+        "Kultura": 6,
+        "Ostatní": 9,
+        "Úroky z dluhu": 2
+    }
+},
+
+brazil: {
+    socialEmployee: 0.11,
+    healthEmployee: 0.03,
+    socialEmployer: 0.20,
+    healthEmployer: 0.05,
+    taxThreshold: 100000000,
+    taxBasic: 0.075,
+    taxHigher: 0.275,
+    expenses: {
+        "Sociální ochrana": 32,
+        "Zdravotnictví": 16,
+        "Školství": 12,
+        "Obrana": 5,
+        "Bezpečnost": 8,
+        "Doprava": 7,
+        "Státní správa": 8,
+        "Ekonomické záležitosti": 7,
+        "Ostatní": 5,
+        "Úroky z dluhu": 12
+    }
+},
+
+chile: {
+    socialEmployee: 0.07,
+    healthEmployee: 0.07,
+    socialEmployer: 0.02,
+    healthEmployer: 0.07,
+    taxThreshold: 100000000,
+    taxBasic: 0.10,
+    taxHigher: 0.35,
+    expenses: {
+        "Sociální ochrana": 30,
+        "Zdravotnictví": 18,
+        "Školství": 15,
+        "Obrana": 5,
+        "Bezpečnost": 8,
+        "Doprava": 8,
+        "Státní správa": 7,
+        "Ekonomické záležitosti": 5,
+        "Ostatní": 4,
+        "Úroky z dluhu": 3
+    }
+},
+
+colombia: {
+    socialEmployee: 0.08,
+    healthEmployee: 0.04,
+    socialEmployer: 0.205,
+    healthEmployer: 0.085,
+    taxThreshold: 100000000,
+    taxBasic: 0.19,
+    taxHigher: 0.39,
+    expenses: {
+        "Sociální ochrana": 28,
+        "Zdravotnictví": 18,
+        "Školství": 14,
+        "Obrana": 7,
+        "Bezpečnost": 10,
+        "Doprava": 7,
+        "Státní správa": 8,
+        "Ekonomické záležitosti": 5,
+        "Ostatní": 3,
+        "Úroky z dluhu": 6
+    }
+},
+
+peru: {
+    socialEmployee: 0.13,
+    healthEmployee: 0,
+    socialEmployer: 0.09,
+    healthEmployer: 0,
+    taxThreshold: 100000000,
+    taxBasic: 0.08,
+    taxHigher: 0.30,
+    expenses: {
+        "Sociální ochrana": 28,
+        "Zdravotnictví": 17,
+        "Školství": 15,
+        "Obrana": 6,
+        "Bezpečnost": 9,
+        "Doprava": 8,
+        "Státní správa": 8,
+        "Ekonomické záležitosti": 6,
+        "Ostatní": 3,
+        "Úroky z dluhu": 3
+    }
+},
+
+uruguay: {
+    socialEmployee: 0.10,
+    healthEmployee: 0.05,
+    socialEmployer: 0.125,
+    healthEmployer: 0.05,
+    taxThreshold: 100000000,
+    taxBasic: 0.10,
+    taxHigher: 0.36,
+    expenses: {
+        "Sociální ochrana": 34,
+        "Zdravotnictví": 16,
+        "Školství": 12,
+        "Obrana": 3,
+        "Bezpečnost": 7,
+        "Doprava": 7,
+        "Státní správa": 8,
+        "Ekonomické záležitosti": 6,
+        "Ostatní": 7,
+        "Úroky z dluhu": 5
     }
 }
 

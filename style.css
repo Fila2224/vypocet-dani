@@ -1,170 +1,376 @@
 
-/* ===== ANCAP THEME ===== */
+/* =================================
+   NEON FINANCE — DESIGN SYSTEM
+================================= */
 
 * {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
-body {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 45px 25px;
-    background: #0a0a0a;
-    color: #eeeeee;
-    font-family: Arial, sans-serif;
+:root {
+    --bg: #080808;
+    --surface: #121212;
+    --yellow: #ffe600;
+    --gold: #ffb800;
+    --white: #ffffff;
+    --gray: #929292;
+    --glow: rgba(255, 230, 0, 0.35);
 }
 
-/* ===== NADPISY ===== */
+body {
+    min-height: 100vh;
+    max-width: 1050px;
+    margin: auto;
+    padding: 65px 30px;
+
+    color: var(--white);
+    font-family: Inter, Arial, sans-serif;
+
+    background:
+        radial-gradient(ellipse at 50% 0%, #423500 0%, transparent 35%),
+        radial-gradient(ellipse at 100% 70%, #251b00 0%, transparent 35%),
+        #080808;
+}
+
+/* =================================
+   HEADINGS
+================================= */
 
 h1 {
-    color: #f5c518;
     font-size: 30px;
-    margin-bottom: 30px;
-    padding-bottom: 15px;
-    border-bottom: 2px solid #d4a900;
-    letter-spacing: 1px;
+    font-weight: 750;
+    letter-spacing: -1px;
+    margin: 65px 0 30px;
 }
 
-h1:last-of-type {
-    margin-top: 55px;
+h1:first-child {
+    font-size: clamp(40px, 7vw, 65px);
+    font-weight: 900;
+    letter-spacing: -3px;
+    margin: 0 0 65px;
+
+    background: linear-gradient(
+        100deg,
+        #fff7a0,
+        #ffe600,
+        #ffae00,
+        #fff3a0
+    );
+
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    animation: shine 4s linear infinite;
+
+    filter: drop-shadow(0 0 18px rgba(255, 220, 0, 0.25));
 }
 
-/* ===== VÝBĚR ZEMĚ ===== */
+@keyframes shine {
+    to {
+        background-position: 200% center;
+    }
+}
+
+/* =================================
+   LABEL
+================================= */
 
 label {
     display: block;
-    margin-bottom: 10px;
-    color: #d4af37;
-    font-weight: bold;
+    color: #b6b6b6;
+    font-size: 14px;
+    margin-bottom: 12px;
 }
+
+/* =================================
+   SELECT
+================================= */
 
 select {
     width: 100%;
-    max-width: 350px;
-    padding: 14px;
-    background: #171717;
-    color: #f5c518;
-    border: 1px solid #a88719;
-    border-radius: 6px;
+    padding: 18px;
+
+    color: white;
+    background: rgba(25, 25, 25, 0.9);
+
+    border: 1px solid rgba(255, 230, 0, 0.2);
+    border-radius: 14px;
+
     font-size: 15px;
+    outline: none;
     cursor: pointer;
+
+    transition: all 0.3s ease;
 }
 
+select:hover,
 select:focus {
-    outline: 2px solid #f5c518;
+    border-color: var(--yellow);
+    box-shadow:
+        0 0 10px rgba(255, 230, 0, 0.15),
+        0 0 30px rgba(255, 230, 0, 0.08);
 }
 
-/* ===== FORMULÁŘ ===== */
+/* =================================
+   SALARY INPUT
+================================= */
 
 form {
     margin: 30px 0;
-    padding: 25px;
-    background: #171717;
-    border: 1px solid #403513;
-    border-radius: 10px;
+    padding: 30px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(35, 30, 10, 0.8),
+        rgba(18, 18, 18, 0.95)
+    );
+
+    border: 1px solid rgba(255, 230, 0, 0.22);
+    border-radius: 20px;
+
+    box-shadow:
+        0 0 25px rgba(255, 210, 0, 0.05),
+        inset 0 0 25px rgba(255, 220, 0, 0.025);
+
+    transition: 0.3s ease;
+}
+
+form:hover {
+    border-color: rgba(255, 230, 0, 0.6);
+    box-shadow:
+        0 0 25px rgba(255, 220, 0, 0.12),
+        0 0 60px rgba(255, 200, 0, 0.06);
 }
 
 input[type="number"] {
     width: 100%;
-    padding: 14px;
-    margin-bottom: 25px;
-    background: #0a0a0a;
-    color: #f5c518;
-    border: 1px solid #a88719;
-    border-radius: 6px;
-    font-size: 18px;
+    padding: 12px 0;
+
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #554900;
+
+    color: var(--yellow);
+    font-size: 34px;
+    font-weight: 800;
+
+    outline: none;
+    transition: 0.3s ease;
 }
 
 input[type="number"]:focus {
-    outline: 2px solid #f5c518;
+    border-color: var(--yellow);
+    text-shadow: 0 0 15px var(--glow);
 }
+
+/* =================================
+   RANGE SLIDER
+================================= */
 
 input[type="range"] {
     width: 100%;
-    accent-color: #f5c518;
+    height: 7px;
+
+    accent-color: var(--yellow);
     cursor: pointer;
+
+    filter: drop-shadow(0 0 5px var(--glow));
+    transition: 0.3s ease;
 }
 
-/* ===== VÝSLEDKOVÉ KARTY ===== */
-
-box {
-    display: block;
-    padding: 20px;
-    margin-bottom: 12px;
-    background: #171717;
-    border: 1px solid #38301a;
-    border-radius: 8px;
-    color: #dddddd;
-    font-size: 16px;
-    transition: 0.2s;
+input[type="range"]:hover {
+    filter: drop-shadow(0 0 12px var(--glow));
 }
 
-box:hover {
-    transform: translateY(-2px);
-    border-color: #d4af37;
-}
+/* =================================
+   RESULT CARDS
+================================= */
 
-/* Čistá mzda */
-
-#cista_mzda {
-    border-left: 4px solid #f5c518;
-    color: #f5c518;
-    font-weight: bold;
-    font-size: 19px;
-}
-
-/* Náklady zaměstnavatele */
-
-#naklady_na_zamestnance {
-    border-left: 4px solid #c49a20;
-}
-
-/* Celkové odvody */
-
-#celkove_odvody_statu {
-    border-left: 4px solid #e0b52c;
-}
-
-/* Sociální pojištění */
-
-#socialni_pojisteni {
-    border-left: 4px solid #a88719;
-}
-
-/* Zdravotní pojištění */
-
+#cista_mzda,
+#pomer,
+#naklady_na_zamestnance,
+#celkove_odvody_statu,
+#socialni_pojisteni,
 #zdravotni_pojisteni {
-    border-left: 4px solid #806817;
+
+    display: block;
+    padding: 26px;
+    margin: 15px 0;
+
+    background: linear-gradient(
+        120deg,
+        rgba(32, 29, 15, 0.85),
+        rgba(18, 18, 18, 0.95)
+    );
+
+    border: 1px solid rgba(255, 230, 0, 0.12);
+    border-radius: 16px;
+
+    box-shadow:
+        0 5px 25px rgba(0, 0, 0, 0.3),
+        inset 0 0 20px rgba(255, 220, 0, 0.015);
+
+    transition: all 0.3s ease;
 }
 
-/* ===== GRAF ===== */
+#cista_mzda:hover,
+#pomer:hover,
+#naklady_na_zamestnance:hover,
+#celkove_odvody_statu:hover,
+#socialni_pojisteni:hover,
+#zdravotni_pojisteni:hover {
+
+    transform: translateY(-5px) scale(1.01);
+
+    border-color: rgba(255, 230, 0, 0.65);
+
+    box-shadow:
+        0 0 15px rgba(255, 230, 0, 0.15),
+        0 0 40px rgba(255, 210, 0, 0.08);
+}
+
+/* =================================
+   CHART
+================================= */
 
 .graf {
-    max-width: 650px;
-    width: 100%;
-    margin: 30px auto;
     padding: 30px;
-    background: #171717;
-    border: 1px solid #a88719;
+    min-height: 350px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(35, 30, 12, 0.8),
+            rgba(15, 15, 15, 0.95)
+        );
+
+    border: 1px solid rgba(255, 230, 0, 0.2);
+    border-radius: 22px;
+
+    box-shadow:
+        0 0 25px rgba(255, 220, 0, 0.06),
+        inset 0 0 35px rgba(255, 220, 0, 0.025);
+
+    transition: 0.4s ease;
+}
+
+.graf:hover {
+    border-color: rgba(255, 230, 0, 0.55);
+
+    box-shadow:
+        0 0 30px rgba(255, 220, 0, 0.12),
+        0 0 70px rgba(255, 200, 0, 0.05);
+}
+
+/* =================================
+   SCROLLBAR
+================================= */
+
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        #ffe600,
+        #ffad00
+    );
     border-radius: 10px;
 }
 
-/* ===== MOBIL ===== */
+/* =================================
+   SELECTION
+================================= */
+
+::selection {
+    background: var(--yellow);
+    color: black;
+}
+
+/* =================================
+   MOBILE
+================================= */
 
 @media (max-width: 600px) {
     body {
-        padding: 25px 15px;
+        padding: 30px 16px;
     }
 
-    h1 {
-        font-size: 24px;
+    h1:first-child {
+        letter-spacing: -2px;
     }
 
     form {
-        padding: 18px;
+        padding: 20px;
     }
 
     .graf {
         padding: 15px;
     }
+}
+
+/* ===== COLORS FOR FINANCIAL DATA ===== */
+
+/* Čistá mzda – zářivá zelenožlutá / zlatá */
+#cista_mzda {
+    color: #ffe66d;
+    text-shadow: 0 0 12px rgba(255, 220, 50, 0.3);
+    border-left: 3px solid #ffe600;
+}
+
+/* Poměr – oranžová */
+#pomer {
+    color: #ffad42;
+    text-shadow: 0 0 12px rgba(255, 150, 40, 0.3);
+    border-left: 3px solid #ff9d32;
+}
+
+/* Náklady zaměstnavatele – zlatá */
+#naklady_na_zamestnance {
+    color: #ffd166;
+    border-left: 3px solid #ffbd35;
+}
+
+/* Celkové odvody – červená */
+#celkove_odvody_statu {
+    color: #ff5555;
+    text-shadow: 0 0 12px rgba(255, 50, 50, 0.3);
+    border-left: 3px solid #ff3838;
+}
+
+/* Sociální pojištění – oranžovočervená */
+#socialni_pojisteni {
+    color: #ff8055;
+    border-left: 3px solid #ff7043;
+}
+
+/* Zdravotní pojištění – oranžová */
+#zdravotni_pojisteni {
+    color: #ffad42;
+    border-left: 3px solid #ff9800;
+}
+
+/* ===== HOVER GLOW ===== */
+
+#cista_mzda:hover {
+    box-shadow: 0 0 25px rgba(255, 230, 0, 0.15);
+}
+
+#pomer:hover,
+#naklady_na_zamestnance:hover {
+    box-shadow: 0 0 25px rgba(255, 150, 40, 0.15);
+}
+
+#celkove_odvody_statu:hover,
+#socialni_pojisteni:hover,
+#zdravotni_pojisteni:hover {
+    box-shadow: 0 0 25px rgba(255, 50, 50, 0.15);
 }
